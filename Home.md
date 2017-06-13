@@ -28,11 +28,24 @@ Illumination transforms ... how do we generalize across illuminations
 
 Dynamic range issues
 
+### About the data
+
+* The scenes and assets are stored on /share (which is backed up, but a bit slow).
+* OI data will be on /share and stay there
+* We convert the OI data to RGB images using functions in this repository.
+* The converted RGB data do stay on share, but 
+* When we run calculations, we copy them onto the SSD (/scratch) drive because that's faster
+* HB converts the RGB training data into the faster unified binary that TF likes to use for further speed.
+
 ## Neural network approaches
 
 We are going to stick with TensorFlow and figure out the simple ways to script it using Keras???
 
 TensorFlow is installed on gray, so that's good.
+
+Shun used 
+ * [YOLO at github](https://github.com/gliese581gg/YOLO_tensorflow/blob/master/YOLO_small_tf.py). 
+ * [Single Shot Detection,SSD](https://github.com/georgesung/ssd_tensorflow_traffic_sign_detection)
 
 
 
