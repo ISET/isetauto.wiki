@@ -44,8 +44,12 @@ We are going to stick with TensorFlow and figure out the simple ways to script i
 TensorFlow is installed on gray, so that's good.
 
 Shun used 
- * [YOLO at github](https://github.com/gliese581gg/YOLO_tensorflow/blob/master/YOLO_small_tf.py). 
+ * [YOLO at github](https://github.com/gliese581gg/YOLO_tensorflow/blob/master/YOLO_small_tf.py)
+ * [Another YOLO](https://github.com/nilboy/tensorflow-yolo) 
  * [Single Shot Detection,SSD](https://github.com/georgesung/ssd_tensorflow_traffic_sign_detection)
+ * [Another SSD](https://github.com/seann999/ssd_tensorflow)
+ * [YASSD](https://github.com/balancap/SSD-Tensorflow)
+
 
 
 
