@@ -8,6 +8,14 @@ At this point HB has rendered a lot of OIs (sensor irradiance) data.  He convert
 
 We need the functions that went and simulated the OI somehow.  These are connected to RenderToolbox4 and RTBScenes.  Maybe we should move the RTBScene functions here.
 
+## Creating simulated scenes
+
+* The assets and scene are produced from CG Trader and various other sources.
+* We convert the scene and assets into a format that can be read by PBRT using RenderToolbox4 (slowish)
+* We use the modified PBRT to produce sensor irradiance image (includes lens description)
+* We use ISET to produce simulated sensor values for training and testing
+
+
 ## Current sensor models.
 
 * fullRGB simulates as if we had three colors at every pixel
@@ -28,7 +36,7 @@ Illumination transforms ... how do we generalize across illuminations
 
 Dynamic range issues
 
-### About the data
+## Data management
 
 * The scenes and assets are stored on /share (which is backed up, but a bit slow).
 * OI data will be on /share and stay there
