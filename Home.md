@@ -38,12 +38,15 @@ Dynamic range issues
 
 ## Data management
 
-* The scenes and assets are stored on /share (which is backed up, but a bit slow).
-* OI data will be on /share and stay there
-* We convert the OI data to RGB images using functions in this repository.
-* The converted RGB data do stay on share, but 
-* When we run calculations, we copy them onto the SSD (/scratch) drive because that's faster
-* HB converts the RGB training data into the faster unified binary that TF likes to use for further speed.
+We store all the data on our server (gray). The main directory with project related data is `/share/wandell/data/NN_Camera_Generalization`. This directory is meant to be used as 'long-term' storage
+it is very expensive (i.e.) slow to access.
+
+This directory contains the following sub-directories
+* **Assets** contains 3D models (meshes, textures, materials), each model is in it's own sub-directory.
+* **Renderings** contains working folders produces by RenderToolbox4 for different recipes. These primarily contain simulated, multispectral sensor irradiance.
+* **Images** contains images produced by camera models from the irradiance data stored in `Renderings`.
+
+Any computation that requires repetitive access to data (such as neural network training) should copy the relevant data to `/scratch` directory. This is a local, 1T SSD drive which reads and writes data very efficiently.
 
 ## Neural network approaches
 
@@ -57,7 +60,6 @@ Shun used
  * [Single Shot Detection,SSD](https://github.com/georgesung/ssd_tensorflow_traffic_sign_detection)
  * [Another SSD](https://github.com/seann999/ssd_tensorflow)
  * [YASSD](https://github.com/balancap/SSD-Tensorflow)
-
 
 
 
