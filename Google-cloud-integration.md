@@ -20,12 +20,21 @@ We also need to specify a JSON file that serves as a token giving you permission
     % Path to a storage admin access key in HB's case.  You will have to
     hints.tokenPath = fullfile('JSON TOKEN FILE FOR YOU');
 
-To generate your very own JSON token file use the [service account](https://cloud.google.com/iam/docs/creating-managing-service-accounts#creating_a_service_account)
+To generate your very own JSON token file, it may be possible to use the [service account](https://cloud.google.com/iam/docs/creating-managing-service-accounts#creating_a_service_account)
 
 ```
 gcloud iam service-accounts create my-sa-123 --display-name "my service account"
 gcloud iam service-accounts list
 ```
+
+The straightforward way is to go to your cloud.google.com login, 
+
+* choose from the left IAM and admin services
+* service account
+* create service account
+* use a name like storage-admin-username
+* Pick the role Storage -> Storage admin
+* Check furnish new private key (select JSON)
 
 Notice that HB had to create a special docker container that wraps around the pbrt-v2-spectral and can be run on the google cloud.  The reason is that on google cloud you have to download the data from the server (which is the cloudFolder) and then return the data.  The gcloud container takes care of moving the data from the cloud bucket and then return the data there.
 
