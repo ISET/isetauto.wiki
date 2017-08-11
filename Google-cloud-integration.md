@@ -1,9 +1,11 @@
 At Stanford, HB set up a google cloud (gcloud) project that we use for running the docker container (pbrt-v2-spectral).  These notes describe the idea.
 
+## Rendering
 The general rendering work flow starts with a Matlab script that builds the scene by incorporating the assets.  There are a variety of commands in Matlab-world (e.g., mexximp...).  Then we get to rtbBatchRender(). 
 
 The rtbBatchRenderer and related commands are stored in the 'cloud' branch of RenderToolbox4 (on the RenderToolbox4 organization, not the scien fork).  This renderer calls the docker container.  
 
+## Gcloud
 There are a few places you must adjust to use the google cloud.
 
 ```
@@ -95,7 +97,13 @@ Run `gcloud help config` to learn how to change individual settings
 This gcloud configuration is called [default]. You can create additional configurations if you work with multiple accounts and/or projects.
 Run `gcloud topic configurations` to learn more.
 
-Some things to try next:
+### kubectl
+
+Useful commands include finding the status of your running jobs
+
+    kubectl get jobs --all-namespaces
+    
+### Some things to try next:
 
 * Run `gcloud --help` to see the Cloud Platform services you can interact with. And run `gcloud help COMMAND` to get help on any gcloud command.
 * Run `gcloud topic -h` to learn about advanced features of the SDK like arg files and output formatting
