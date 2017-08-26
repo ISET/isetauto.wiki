@@ -6,6 +6,9 @@ The general rendering work flow starts with a Matlab script that builds the scen
 The rtbBatchRenderer and related commands are stored in the 'cloud' branch of RenderToolbox4 (on the RenderToolbox4 organization, not the scien fork).  This renderer calls the docker container.  
 
 ## Gcloud
+
+Download [gcloud, gsutil, kubectl here](https://cloud.google.com/sdk/)
+
 There are a few places you must adjust to use the google cloud.
 
 ```
