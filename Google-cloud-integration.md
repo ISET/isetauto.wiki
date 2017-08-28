@@ -131,4 +131,8 @@ Useful commands include finding the status of your running jobs
 
 ## Alicloud set up
 
-ZL had an account.  We used [this alibaba page](https://help.aliyun.com/document_detail/53752.html?spm=5176.doc53751.6.805.uNzuIf) instructions to build up an ECS (elastic compute service) cluster that works with kubernetes (k8s).  It is k8s because we use the first letter, the number of in between letters, and the last letter.
+ZenhyiLiu and WingYang had an alibaba account. 
+
+We used [this alibaba page](https://help.aliyun.com/document_detail/53752.html?spm=5176.doc53751.6.805.uNzuIf) instructions to build up an ECS (elastic compute service) cluster that works with kubernetes (k8s).  It is k8s because we use the first letter, the number of in between letters, and the last letter.
+
+We did this on the Chinese web site.  It is not clear that we could have done it on the International (English) web site.  I sort of think we couldn't.  
