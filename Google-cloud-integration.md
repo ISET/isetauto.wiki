@@ -1,11 +1,17 @@
-At Stanford, HB set up a google cloud (gcloud) project that we use for running the docker container (pbrt-v2-spectral).  These notes describe the idea.
+
 
 ## Rendering
-The general rendering work flow starts with a Matlab script that builds the scene by incorporating the assets.  There are a variety of commands in Matlab-world (e.g., mexximp...).  Then we get to rtbBatchRender(). 
+The general rendering work flow starts with a Matlab script that builds the scene by incorporating the assets.  There are a variety of commands in Matlab-world (e.g., mexximp...).  
 
-The rtbBatchRenderer and related commands are stored in the 'cloud' branch of RenderToolbox4 (on the RenderToolbox4 organization, not the scien fork).  This renderer calls the docker container.  
+Then we get to rtbBatchRender(). The rtbBatchRenderer and related commands are stored in the 'cloud' branch of RenderToolbox4 (on the RenderToolbox4 organization, not the scien fork).  This renderer calls the docker container.
+
+The docker container for PBRT is stored on the cloud and executed on an cluster that is set up on Google.  Instructions for interacting with gcloud through a web-browser should be put somewhere on this wiki.
+
+The web page [web page google cloud console](https://console.cloud.google.com) is here.
 
 ## Gcloud
+
+At Stanford, HB set up a google cloud (gcloud) project that we use for running the docker container (pbrt-v2-spectral).  These notes describe the general installation of gcloud (and with it kubernetes).
 
 Download [gcloud, gsutil, kubectl here](https://cloud.google.com/sdk/)
 
