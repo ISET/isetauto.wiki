@@ -102,6 +102,16 @@ Run `gcloud topic configurations` to learn more.
 
 ### kubectl
 
+To install kubernetes, see [this page](https://kubernetes.io/docs/tasks/tools/install-kubectl/).
+
+You can use a curl command, or 
+
+    gcloud components install kubectl
+
+or 
+
+    brew install kubectl
+
 Useful commands include finding the status of your running jobs
 
     kubectl get jobs --all-namespaces
