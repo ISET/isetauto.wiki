@@ -1,28 +1,37 @@
 
 Data are on gray/sni-vcs in /share/wandell/data/NN_Camera_Generalization
 
-
 # Assets
-3-D models of objects used in the simulation
+3-D models of objects used in the simulation.  
+
+Assets are composed of multiple meshes.  The may come from a variety of sources, say Blender or Maya.  When we run RenderToolbx4 we read these files, convert them into Assimp, and from there to the PBRT format.  The top level *.pbrt file references these component files.
 
 # Rendering
 
-## Car-Complete-Pinhole
+This describes the organization of the data in the Multi-object data formats.
+
+### The Data files
+
+The data<>.zip files contain all the files needed to re-render a scene on the Google Cloud.  Each data file is the collection of several hundred different scenes.  Each scene includes a top-level PBRT files as well as all of the mesh and material components required by PBRT to render. For a realistic car scene there may be 10s of thousands of these textures, materials and mesh component files. 
+
+Each data<>.zip file contains hundreds of these scenes.  In principle we can extract a single scene from the data<>.zip file and run PBRT-V2-SPECTRAL on that scene.  We should do this to check.
+
+When we transfer to run on the Cloud, we send multiple scenes.  All the scenes in the data<>.zip file are moved up together at once. 
+
+To reproduce the rendering, you only need these files.
 
 Top level directories of the output files from the render toolbox working directory.  It is given a name according to the recipe and many things are put in the output working directory.
 
-Assets are composed of multiple meshes
 
 ### resources/*
 Contains the textures and resources needed to render a particular scene.
 
 ### scenes/*
 
-The top level PBRT file (*.pbrt) makes reference to a lot of component files.  These component files are in the scenes directory.  The top level file is the one that has 'WorldAttributes' and 'Camera' and so forth.
+This folder contains ONLY the mesh files for the scene components. These component files are in the scenes directory. We can probably delete these because they are already in the data<>.zip file.  But we are being conservative and keeping them for now.
 
-We keep these because it is possible to run PBRT (V2) on these files to reproduce the scene.  We would not have to run the whole RenderToolbxo4 script.
 
-These files are built when we convert from, say, the Assimp representation to the PBRT format.  So, we import the Blender data, convert them to Assimp, and then as we write out these files appear.  The *.pbrt file references them.
+
 
 ### renderings/PBRTCloud
 
@@ -38,10 +47,9 @@ The <>.mat is the matlab version of the <>.dat file.   RenderToolbox reads the d
 
 
 
-###
-data<>.zip
 
-## Multi-object
+
+
 
 
 
