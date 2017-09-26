@@ -1,11 +1,11 @@
 
-HB uses the object methods in the TensorFlow site to evaluate different sensors. He [forked the TensorFlowModels repository](https://github.com/scienstanford/models).  The fork has two changes to run with our project. The first is an added .py script to generate tfRecord files for our data sets.  The second was to modify the code to output object predictions in a JSON file.
+HB uses the object methods in the TensorFlow site to evaluate different sensors. He [forked the TensorFlowModels repository](https://github.com/scienstanford/models).  The fork has two changes to run with our project. The first is an added .py script to generate tfRecord files for our data sets.  The second was to [modify a function](https://github.com/scienstanford/models/commit/df58179ebcd74163b81b295cc31cb30f3cbb65f9#diff-09e32bb713818b5f66d42726a4f0f173) to output object predictions in a JSON file.
 
 # Installation
 
 First clone the models respository
 
-   git clone https://github.com/scienstanford/models.git
+    git clone https://github.com/scienstanford/models.git
 
 Although HB forked the entire tensor flow model repository, we only use the sub-directory 'object_detection'.  When we use models from that project we cite
 
@@ -17,6 +17,6 @@ The installation instructions for that repository [can be found here](https://gi
 
 We had to have protoc version 3.3.0 installed on gray for the object_detection code to run.  The issue and solution is described here.
 
-   https://github.com/tensorflow/models/issues/1834
+    https://github.com/tensorflow/models/issues/1834
 
 On gray, we moved the installed protoc to protoc-2.5.0 and made protoc a link to protoc_3.3/bin/protoc.
