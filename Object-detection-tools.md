@@ -1,6 +1,5 @@
 
-HB uses the object methods described on the TensorFlow site.  He [forked that repository](https://github.com/scienstanford/models) and made a few changes to run with our project.
-
+HB uses the object methods in the TensorFlow site to evaluate different sensors. He [forked the TensorFlowModels repository](https://github.com/scienstanford/models).  The fork has two changes to run with our project. The first is an added .py script to generate tfRecord files for our data sets.  The second was to modify the code to output object predictions in a JSON file.
 
 # Installation
 
@@ -14,7 +13,7 @@ Although HB forked the entire tensor flow model repository, we only use the sub-
 
 The installation instructions for that repository [can be found here](https://github.com/scienstanford/models/blob/master/object_detection/g3doc/installation.md).  There are a large number of pip installs to get this set up.  HB did these on gray.
 
-## Install issue
+## Protoc issue
 
 We had to have protoc version 3.3.0 installed on gray for the object_detection code to run.  The issue and solution is described here.
 
