@@ -1,0 +1,23 @@
+
+HB uses the object methods described on the TensorFlow site.  He [forked that repository](https://github.com/scienstanford/models) and made a few changes to run with our project.
+
+
+# Installation
+
+First clone the models respository
+
+   git clone https://github.com/scienstanford/models.git
+
+Although HB forked the entire tensor flow model repository, we only use the sub-directory 'object_detection'.  When we use models from that project we cite
+
+"Speed/accuracy trade-offs for modern convolutional object detectors." Huang J, Rathod V, Sun C, Zhu M, Korattikara A, Fathi A, Fischer I, Wojna Z, Song Y, Guadarrama S, Murphy K, CVPR 2017
+
+The installation instructions for that repository [can be found here](https://github.com/scienstanford/models/blob/master/object_detection/g3doc/installation.md).  There are a large number of pip installs to get this set up.  HB did these on gray.
+
+## Install issue
+
+We had to have protoc version 3.3.0 installed on gray for the object_detection code to run.  The issue and solution is described here.
+
+   https://github.com/tensorflow/models/issues/1834
+
+On gray, we moved the installed protoc to protoc-2.5.0 and made protoc a link to protoc_3.3/bin/protoc.
