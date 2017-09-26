@@ -1,4 +1,5 @@
 * [Overview](Home)
 * [Installation](Object-detection-tools-installation)
 * [Scene rendering](Create-image-collections)
+  * [Data storage](Data-storage)
 * [Network evaluation](Evaluate-object-detection-algorithms)
