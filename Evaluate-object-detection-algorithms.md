@@ -1,4 +1,15 @@
 
-T
+How to run the object_detection algorithms on the TensorFlow records.
 
- Run the object_detection algorithm
+### Setup
+
+To run an algorithm we need to specify the 'proto' files that define the network architecture, the input TF records, the type of metric,and the location to place the outputs.  These are established using configuration files, such as the ones [in this directory](https://github.com/scienstanford/models/tree/master/object_detection/samples/configs).
+
+You can specify all of the configurations in one file, or you can specify the different components in different files.
+
+
+
+
+### Example
+
+For example, to evaluate the algorithm RCNN
