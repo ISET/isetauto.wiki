@@ -11,7 +11,7 @@ Suppose you have run PBRT, you have a long list of irradiance images, and you wo
 
 PBRT produces the irradiance (or radiance) data and pixel-level object-instance label files.
  
-Load the OI data, pick a sensor model, and generate the images.  See the script ....
+Load the OI data, pick a sensor model, and generate the images. The outputs can be either PNG or JPEG files. See the script ....
 
 Create the image label the images by running a function that inputs the label files and outputs the bounding boxes. 
 
