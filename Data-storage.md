@@ -8,9 +8,11 @@ Assets are composed of multiple meshes.  The may come from a variety of sources,
 
 # Rendering
 
-### The Data files
+### Data files (zipped)
 
-The data<>.zip files contain all the files needed to re-render a scene on the Google Cloud.  Each data file is the collection of several hundred different scenes.  Each scene includes a top-level PBRT files as well as all of the mesh and material components required by PBRT to render. For a realistic car scene there may be 10s of thousands of these textures, materials and mesh component files. 
+Each data<>.zip files contain all the files needed to re-render a scene on the Google Cloud.  The zip file includes several hundred different scenes.  
+
+Each individual scene includes a top-level PBRT files as well as all of the mesh and material components required by PBRT to render. For a realistic car scene there may be 10s of thousands of these textures, materials and mesh component files. 
 
 Each data<>.zip file contains hundreds of these scenes.  In principle we can extract a single scene from the data<>.zip file and run PBRT-V2-SPECTRAL on that scene.  We should do this to check.
 
