@@ -1,12 +1,14 @@
-Welcome to the NN_Camera_Generalization wiki!
+The **NN_Camera_Generalization** project aims to assess the impact optics and sensor parameters on neural network object classification.
 
-This project is to ...
+We are using RenderToolbox4, pbrt-v2-spectral, and ISET to create test sensor data. We used object detection networks from Google's TensorFlow project and compared performance from images created using different parameters for the optics and sensors.
 
-This wiki describes our experience in (a) creating the training data, (b) train the networks, and (c) test the network.
+The Assets and Renderings are currently stored in 
 
-At this point HB has rendered a lot of OIs (sensor irradiance) data.  He converts from irradiance to camera RGB and those data are stored in /usr/share/wandell/users/shun/*.  One thing we should keep here are the scripts that HB used to convert the OI to the RGBs.  Each script takes about XXX time to run on the 2500 training images.
+    /share/wandell/data/NN_Camera_Generalization  
 
-We need the functions that went and simulated the OI somehow.  These are connected to RenderToolbox4 and RTBScenes.  Maybe we should move the RTBScene functions here.
+Within the Rendering directory we have MultiObject-Pinhole resources.  These files are described in more detail below.  They should be described in the Data Storage wiki page as well.
+
+One thing we should keep here are the scripts that HB used to convert the OI to the RGBs.  Each script takes about XXX time to run on the 2500 training images.
 
 ## Creating simulated scenes
 
@@ -52,7 +54,7 @@ Any computation that requires repetitive access to data (such as neural network 
 
 We are going to stick with TensorFlow and figure out the simple ways to script it using Keras???
 
-TensorFlow is installed on gray, so that's good.
+TensorFlow is installed on gray, so that's good.  There is another page describing more about the TensorFlow object_detection methods.
 
 Shun used 
  * [YOLO at github](https://github.com/gliese581gg/YOLO_tensorflow/blob/master/YOLO_small_tf.py)
