@@ -3,7 +3,7 @@ This project aims to assess the impact optics and sensor parameters on neural ne
 
 This repository includes the work we are doing to produce realistic driving scenes (see https://github.com/ISET/iset3d) and that are acquired with a variety of camera designs (see https://github.com/ISET/isetcam). We use the data from multiple camera designs to evaluate how well trained object detection networks generalize across camera designs.
 
-Over time, the repository will contain the analyses from multiple papers on this topic. This repository will depend on the isetcam, iset3d and isetcloud repositories. In some instances, we may also depend on the RenderToolbox4 repository.
+Over time, the repository will contain the analyses from multiple papers on this topic. This repository will depend on the isetcam, iset3d and isetcloud repositories. (iset3d has removed our dependency on the RenderToolbox4)
 
 We iset3d and isetcam to create test sensor data. We used object detection networks from Google's TensorFlow project and compared performance from images created using different parameters for the optics and sensors.
 
