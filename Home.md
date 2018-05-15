@@ -7,10 +7,11 @@ Over time, the repository will contain the analyses from multiple papers on this
 
 We iset3d and isetcam to create test sensor data. We used object detection networks from Google's TensorFlow project and compared performance from images created using different parameters for the optics and sensors.
 
-More information can be found in https://github.com/ISET/isetauto/blob/master/README.md
+More information can be found in https://github.com/ISET/isetauto/blob/master/README.md  
+
 We will organize the wiki pages and incorporate much of what is in the README.md file here.
 
-More details below should be put in separate wiki pages
+The details below should be put in separate wiki pages
 
 The Assets and Renderings are currently stored in  /share/wandell/data/NN_Camera_Generalization  
 
