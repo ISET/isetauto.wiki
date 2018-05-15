@@ -1,12 +1,18 @@
-The **NN_Camera_Generalization** project aims to assess the impact optics and sensor parameters on neural network object classification.
+
+This project aims to assess the impact optics and sensor parameters on neural network object classification. More specifically, we wish to determine how well machine-learning algorithms (mainly convolutional networks) generalize for different types of cameras. The camera variations include lenses, CFAs and other design possibilities.
+
+This repository includes the work we are doing to produce realistic driving scenes and that are acquired with a variety of camera designs. We use the data from multiple camera designs to evaluate how well trained object detection networks generalize across camera designs.
+
+Over time, the repository will contain the analyses from multiple papers on this topic. This repository will depend on the isetcam, iset3d and isetcloud repositories. In some instances, we may also depend on the RenderToolbox4 repository.
 
 We are using RenderToolbox4, pbrt-v2-spectral, and ISET to create test sensor data. We used object detection networks from Google's TensorFlow project and compared performance from images created using different parameters for the optics and sensors.
 
-The Assets and Renderings are currently stored in 
-
-    /share/wandell/data/NN_Camera_Generalization  
+The Assets and Renderings are currently stored in  /share/wandell/data/NN_Camera_Generalization  
 
 Within the Rendering directory we have MultiObject-Pinhole resources.  These files are described in more detail below.  They should be described in the Data Storage wiki page as well.
+
+More information can be found in https://github.com/ISET/isetauto/blob/master/README.md
+We will organize the wiki pages and incorporate much of what is in the README.md file here. 
 
 One thing we should keep here are the scripts that HB used to convert the OI to the RGBs.  Each script takes about XXX time to run on the 2500 training images.
 
