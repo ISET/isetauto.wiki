@@ -4,6 +4,7 @@
 * [Scene](About-scenes)
   * [Creation](Create-image-collections)
   * [Storage](Scene-data-storage)
+  * [Example object](example-object)
   * [Example scene](example-scene)
 * [Network evaluation](Evaluate-object-detection-algorithms)
 * [Papers](Paper-list)
