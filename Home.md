@@ -1,16 +1,8 @@
-This project aims to assess the impact optics and sensor parameters on neural network object classification. More specifically, we wish to determine how well machine-learning algorithms (mainly convolutional networks) generalize for different types of cameras. The camera variations include lenses, CFAs and other design possibilities. Over time the repository will grow to contain analyses from multiple papers on this topic. 
+This project aims to assess the impact optics and sensor parameters on object detection networks. Specifically, we simulate how well machine-learning algorithms (mainly convolutional neural networks) generalize between different camera designs. The camera designs vary lenses, CFAs and other design features. Over time we expect that this repository will host analyses from multiple papers. 
 
-This repository includes work we are doing to produce realistic driving scenes [iset3d](https://github.com/iset/iset3d) that are acquired with a variety of [camera designs](https://github.com/ISET/isetcam). We use [isetcloud](https://github.com/iset/isetcloud/wiki) to analyze object detection networks from Google's TensorFlow project to understand how optics and sensors choices influence machine-learning behavior.
+## Dependencies
+This repository depends on methods that produce realistic driving scenes [iset3d](https://github.com/iset/iset3d) and methods that implement a variety of [camera designs](https://github.com/ISET/isetcam). We use [isetcloud](https://github.com/iset/isetcloud/wiki) to analyze object detection networks from Google's TensorFlow project to understand how optics and sensors choices influence machine-learning behavior.
 
-At the moment, additional information can be found in [the README](https://github.com/ISET/isetauto/blob/master/README.md) for this repository. We will incorporate that information with more supporting detail here. 
-
-The details below should be put in separate wiki pages
-
-The Assets and Renderings are currently stored in  /share/wandell/data/NN_Camera_Generalization  
-
-Within the Rendering directory we have MultiObject-Pinhole resources.  These files are described in more detail below.  They should be described in the Data Storage wiki page as well.
-
-One thing we should keep here are the scripts that HB used to convert the OI to the RGBs.  Each script takes about XXX time to run on the 2500 training images.
 
 ## Creating simulated scenes
 
