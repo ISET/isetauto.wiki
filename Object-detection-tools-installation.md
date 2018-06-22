@@ -1,6 +1,6 @@
 # Installation
 
-e only use the sub-directory 'object_detection'.  When we use models from that project we cite
+We use network models from the tensorflow site, and particularly sub-directory 'object_detection'.  When we use models from that project we cite
 
 ```
 Speed/accuracy trade-offs for modern convolutional object detectors.
@@ -9,7 +9,7 @@ Huang J, Rathod V, Sun C, Zhu M, Korattikara A,
 CVPR 2017
 ```
 
-We are now installing access to Tensorflow methods within [isetcloud](https://github.com/iset/isetcloud/wiki).
+We are installing access to these Tensorflow methods within [isetcloud](https://github.com/iset/isetcloud/wiki), though originally HB did it differently (see below).
 
 ## Protoc issue
 
