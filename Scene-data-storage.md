@@ -1,14 +1,21 @@
 
-Data are in the directory /share/wandell/data/NN_Camera_Generalization. The directory can be reached from both on gray.stanford.edu and the sni-vcs computers.
+Assets and scene data are currently stored in the directory /share/wandell/data/NN_Camera_Generalization (on gray, or other Wandell lab machines). 
+
+We anticipate moving these data sets to Flywheel.  Maybe by October 1, 2018.
  
 # Assets
 3-D models of objects used in the simulation.  
 
 Assets are composed of multiple meshes.  The may come from a variety of sources, say Blender or Maya.  When we run RenderToolbx4 we read these files, convert them into Assimp, and from there to the PBRT format.  The top level *.pbrt file references these component files.
 
+We now have ways to convert these assets into PBRT files using cinema4d plugin with PBRT V3.  A new approach.  That should get described in iset3d and linked to from here.
+
 # Rendering
 
+HB used this approach.  We need to update the story.
+
 ### Data files (zipped)
+
 
 Each data<>.zip files contain all the files needed to re-render a scene on the Google Cloud.  The zip file includes several hundred different scenes.  
 
