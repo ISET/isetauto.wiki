@@ -3,3 +3,5 @@
 * [Scene rendering](Create-image-collections)
   * [Data storage](Data-storage)
 * [Network evaluation](Evaluate-object-detection-algorithms)
+* [Papers](Paper-list)
+   * [EI 2018 Blasinski](EI-2018-Blasinski)
