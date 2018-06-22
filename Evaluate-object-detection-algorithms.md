@@ -9,6 +9,5 @@ You can specify all of the configurations in one file, or you can specify the di
 
 ### Example
 
-The configuration files for the NN_camera_generalization [network are here]
-(https://github.com/scienstanford/NN_Camera_Generalization/tree/master/Code/Evaluations/Networks).  There are additional configuration files for 
+The configuration files for the NN_camera_generalization [network are here](https://github.com/scienstanford/NN_Camera_Generalization/tree/master/Code/Evaluations/Networks).  There are additional configuration files for 
 For example, to evaluate the algorithm RCNN
