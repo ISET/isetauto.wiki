@@ -1,7 +1,7 @@
 * [Overview](Home)
 * [Installation](Object-detection-tools-installation)
 * [Assets](Assets)
-* [Scene]
+* [Scene](About-scenes)
   * [Creation](Create-image-collections)
   * [Storage](Scene-data-storage)
 * [Network evaluation](Evaluate-object-detection-algorithms)
