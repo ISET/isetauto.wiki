@@ -1,15 +1,8 @@
+This project aims to assess the impact optics and sensor parameters on neural network object classification. More specifically, we wish to determine how well machine-learning algorithms (mainly convolutional networks) generalize for different types of cameras. The camera variations include lenses, CFAs and other design possibilities. Over time the repository will grow to contain analyses from multiple papers on this topic. 
 
-This project aims to assess the impact optics and sensor parameters on neural network object classification. More specifically, we wish to determine how well machine-learning algorithms (mainly convolutional networks) generalize for different types of cameras. The camera variations include lenses, CFAs and other design possibilities.
+This repository includes work we are doing to produce realistic driving scenes [iset3d](https://github.com/iset/iset3d) that are acquired with a variety of [camera designs](https://github.com/ISET/isetcam). We use [isetcloud](https://github.com/iset/isetcloud/wiki) to analyze object detection networks from Google's TensorFlow project to understand how optics and sensors choices influence machine-learning behavior.
 
-This repository includes the work we are doing to produce realistic driving scenes (see https://github.com/ISET/iset3d) and that are acquired with a variety of camera designs (see https://github.com/ISET/isetcam). We use the data from multiple camera designs to evaluate how well trained object detection networks generalize across camera designs.
-
-Over time, the repository will contain the analyses from multiple papers on this topic. This repository will depend on the isetcam, iset3d and isetcloud repositories. (iset3d has removed our dependency on the RenderToolbox4)
-
-We iset3d and isetcam to create test sensor data. We used object detection networks from Google's TensorFlow project and compared performance from images created using different parameters for the optics and sensors.
-
-More information can be found in https://github.com/ISET/isetauto/blob/master/README.md  
-
-We will organize the wiki pages and incorporate much of what is in the README.md file here.
+At the moment, additional information can be found in [the README](https://github.com/ISET/isetauto/blob/master/README.md) for this repository. We will incorporate that information with more supporting detail here. 
 
 The details below should be put in separate wiki pages
 
