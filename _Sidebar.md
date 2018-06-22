@@ -1,4 +1,5 @@
 * [Overview](Home)
+* [Assets](Assets)
 * [Installation](Object-detection-tools-installation)
 * [Scene rendering](Create-image-collections)
   * [Data storage](Data-storage)
