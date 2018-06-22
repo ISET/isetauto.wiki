@@ -1,6 +1,6 @@
 These are the notes for how HB implemented his analyses at the EI conference and also for his dissertation.
 
-We have moved on from these repositories, but this got us started.
+We have moved on from these repositories, and we have moved most of our computations to GCP and the vistalab VM. But this got us started.  Also, we still use gray for some purposes because it has so many GPUs.
 
 ## Dependencies
 1. ISETCAM
