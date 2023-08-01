@@ -6,6 +6,7 @@
   * [Storage](Scene-data-storage)
   * [Example object](example-object)
   * [Example scene](example-scene)
+* [Scenarios](Scenario-creation)
 * [Network evaluation](Evaluate-object-detection-algorithms)
 * [Papers](Paper-list)
    * [EI 2018 Blasinski](EI-2018-Blasinski)
