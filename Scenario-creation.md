@@ -9,6 +9,8 @@ The ADT has an app called the Driving Scenario Designer (DSD).  This is an inter
 To work correctly with ISETAuto you need to:
 * Add a camera to the subject vehicle (that DSD calls the Ego Vehicle).
 * Set the Scenario name to match the name of the Road you are using, so ISETAuto knows which base scene to use.
+* Similarly, set the names of Vehicles and Actors to match those of existing assets in ISETAuto
+  (for example, the scenario below uses "car_058" (F150), "pedestrian_001", "deer_001", etc.
 * Set the "Step" time to something reasonable for ISETAUto -- as we use it as the rate we compute scenes, which is expensive.
 
 Dave has implemented a large set of functions that convert the DSD output into a format that we can render with PBRT. Essentially the create a simulation in ISETAuto that runs in parallel to the simulation engine running in Matlab's Driving Scenario.
