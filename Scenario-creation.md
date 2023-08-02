@@ -4,9 +4,16 @@ To create short action videos, we are using the Matlab Automated Driving Toolbox
 
 First, we get a road.  We have pre-built roads (e.g., road_020).  At this time, it is best to use one of these pre-built roads.
 
-The ADT has an app called the Driving Scenario Designer (DSD).  This is an interface that allows us to place assets on a road visually.  It also has panels that come that set the orientation, velocity, of moving objects.  You also add a camera location through this app.  Dave implemented a large set of functions that convert the DSD output into a format that we can render with PBRT.
+The ADT has an app called the Driving Scenario Designer (DSD).  This is an interface that allows us to place assets on a road visually.  It also has panels that come that set the orientation and trajectory of moving objects.  
 
-After initializing the Scenario, we export it.  This creates a Matlab file that we will very slightly modify to use our subclass of the driving scenario object.  Our subclass provides the interface to ISET3d methods.
+To work correctly with ISETAuto you need to:
+* Add a camera to the subject vehicle (that DSD calls the Ego Vehicle).
+* Set the Scenario name to match the name of the Road you are using, so ISETAuto knows which base scene to use.
+* Set the "Step" time to something reasonable for ISETAUto -- as we use it as the rate we compute scenes, which is expensive.
+
+Dave has implemented a large set of functions that convert the DSD output into a format that we can render with PBRT. Essentially the create a simulation in ISETAuto that runs in parallel to the simulation engine running in Matlab's Driving Scenario.
+
+After creating a Scenario in the DSD, we export it to a Matlab function (using the appropriate Menu item).  This creates a Matlab file that we will very slightly modify to use our subclass of the driving scenario object.  Our subclass provides the interface to ISET3d methods. Typically this means changing the call to drivingScenario (Matlab's class) to ia_drivingScenario (our sub-class). That call is typically around the area of line 79-81.
 
 An example of a file that has been output from the DSD is initialPAEBTest.m in 'isetauto/data/scenes/road/road_020'.  That file has been (slightly) modified by replacing one call that looks roughly like this:
 
