@@ -4,7 +4,7 @@ To create short action videos, we are using the Matlab Automated Driving Toolbox
 
 First, we get a road.  We have pre-built roads (e.g., road_020).  At this time, it is best to use one of these pre-built roads.
 
-The ADT has an app called the Driving Scenario Designer (DSD).  This is an interface that allows us to place assets on a road visually.  It also has panels that come that set the orientation and trajectory of moving objects.  
+The ADT has an app called the Driving Scenario Designer (DSD).  This is an interface that allows us to place assets on a road visually.  It also has panels that allow us to set the orientation and trajectory of moving objects.  
 
 To work correctly with ISETAuto you need to:
 * Add a camera to the subject vehicle (that DSD calls the Ego Vehicle).
