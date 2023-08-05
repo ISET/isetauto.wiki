@@ -30,6 +30,12 @@ The ia_drivingScenario is the subclass with the needed hooks.
 
 As coded, the scenario uses Matlab's YOLOv4 object detector to look for pedestrians. That requires the Computer Vision Toolbox, and the YOLOv4 detector model auxiliary download.
 
+## Advanced Options
+
+* **dataOnly** flag runs the scenario with the car at full speed and no rendering, to provide an idea of time versus distance
+
+* **debug **flag floats the camera above the car, looking down, to provide a bird's eye view of the scene (but of course isn't realistic)
+
 ## Side notes
 
 We would like to build simple roads that come from [OpenDrive format](https://www.opendrive.com/) files. but we are not quite done with that.  Zhenyi can do it manually, but we don't have a purely automated way of going through the export and conversion.  Zhenyi does something with Blender.
