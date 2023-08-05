@@ -34,7 +34,7 @@ As coded, the scenario uses Matlab's YOLOv4 object detector to look for pedestri
 
 * **dataOnly** flag runs the scenario with the car at full speed and no rendering, to provide an idea of time versus distance
 
-* **debug **flag floats the camera above the car, looking down, to provide a bird's eye view of the scene (but of course isn't realistic)
+* **debug** flag floats the camera above the car, looking down, to provide a bird's eye view of the scene (but of course isn't realistic)
 
 ## Side notes
 
