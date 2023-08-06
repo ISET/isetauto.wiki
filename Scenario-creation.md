@@ -1,6 +1,6 @@
 ## Overview
 
-To create short action videos, we are using the Matlab Automated Driving Toolbox (ADT).
+To create driving scenarios, including both ones that we record as videos, as well as being able to pick out "metric" scenes that can be used to evaluate lenses, sensors, and object detectors, we rely on Matlab's Automated Driving Toolbox (ADT) to help us with the basics.
 
 First, we get a road.  We have pre-built roads (e.g., road_020).  At this time, it is best to use one of these pre-built roads.
 
